@@ -55,28 +55,37 @@
 
 <h2>Selected work</h2>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
+<p align="center">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=rickviper&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F66552399%3Fu%3Db327f02a567181b832d72775dd5cdc0b61955997%26v%3D4&repos=rickviper%2FpixelForge%2Crickviper%2Flasso%2Crickviper%2FCODORA%2Crickviper%2FFastApiMediaSharingPlatform&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=rickviper&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F66552399%3Fu%3Db327f02a567181b832d72775dd5cdc0b61955997%26v%3D4&repos=rickviper%2FpixelForge%2Crickviper%2Flasso%2Crickviper%2FCODORA%2Crickviper%2FFastApiMediaSharingPlatform&v=recruiter-projects-1&mode=dark" width="100%" alt="ULLAS ROY selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=rickviper&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F66552399%3Fu%3Db327f02a567181b832d72775dd5cdc0b61955997%26v%3D4&amp;repos=rickviper%2FpixelForge%2Crickviper%2Flasso%2Crickviper%2Ffinnacle%2Crickviper%2FFastApiMediaSharingPlatform&amp;v=recruiter-projects-2&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=rickviper&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F66552399%3Fu%3Db327f02a567181b832d72775dd5cdc0b61955997%26v%3D4&amp;repos=rickviper%2FpixelForge%2Crickviper%2Flasso%2Crickviper%2Ffinnacle%2Crickviper%2FFastApiMediaSharingPlatform&amp;v=recruiter-projects-2&amp;mode=dark" width="100%" alt="ULLAS ROY selected projects" />
 </picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/rickviper/pixelForge">pixelForge</a></h3>
-<p>Batch AI upscaling with Real-ESRGAN on your local GPU (auto-detects CUDA / MPS / CPU), sequential queue, full metadata + before/after comparison.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/rickviper/pixelForge">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+</p>
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/rickviper/lasso">lasso</a></h3><p>A lightweight, privacy-focused Android utility that brings Circle to Search functionality to unsupported devices. Draw around anything on your screen</p><p><sub>Kotlin · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/Vinayak2005917/CODORA">CODORA</a></h3><p>CODORA is a collaborative AI workspace for writing documents and generating code. It includes a Django backend and a static frontend with pages for lo</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/rickviper/FastApiMediaSharingPlatform">FastApiMediaSharingPlatform</a></h3><p>Personal learning project created to explore and understand FastAPI, a modern, fast web framework for building APIs with Python. The project implement</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/rickviper/pixelForge">pixelForge</a></h3>
+<p>Batch-upscale images locally with Real-ESRGAN and compare the results side by side.</p>
+<p><sub>Python · PyTorch · Real-ESRGAN</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/rickviper/lasso">lasso</a></h3>
+<p>Android utility that brings Circle to Search to unsupported devices through Google Lens.</p>
+<p><sub>Kotlin · Android SDK · Gradle</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/rickviper/finnacle">Finnacle</a></h3>
+<p>Personal finance tracker for monitoring spending, managing budgets, and planning savings goals.</p>
+<p><sub>TypeScript · Next.js · Prisma · SQLite · NextAuth</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/rickviper/FastApiMediaSharingPlatform">FastApiMediaSharingPlatform</a></h3>
+<p>Instagram-style media-sharing app built to explore FastAPI, with a Streamlit frontend.</p>
+<p><sub>Python · FastAPI · Streamlit · SQLAlchemy</sub></p>
+</td>
 </tr>
 </table>
 
@@ -101,43 +110,68 @@
 
 ## 🛠️ Languages & Tools
 
-> ## Programming Languages
+### Programming Languages
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="48" height="48" style="margin: 4px;" />
 </p>
 
-> ## Frontend
+### Frontend
+
 <p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" alt="Streamlit" width="48" height="48" style="margin: 4px;" />
 </p>
 
-> ## Backend
+### Backend & Databases
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
-</p>
-
-> ## Database
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="SQL" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="Flask" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="Prisma" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
 </p>
 
-> ## DevOps & Cloud
+### Mobile
+
 <p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android SDK" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gradle/gradle-original.svg" alt="Gradle" width="48" height="48" style="margin: 4px;" />
+</p>
+
+### AI & Computer Vision
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="48" height="48" style="margin: 4px;" />
+</p>
+
+### DevOps & Cloud
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/oracle/oracle-icon.svg" alt="Oracle Cloud Infrastructure" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" />
 </p>
 
-> ## Tools
+### Testing & Tools
+
 <p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" />
   <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" />
@@ -166,4 +200,4 @@
 
 <b>Education</b>
 
-- Bachelor of Engineering (B.E.) – Computer Science &amp; Engineering — AMC Engineering College under VTU, Bengaluru (2023 – 2027)
+- Bachelor of Engineering (B.E.) – Computer Science &amp; Engineering — AMC Engineering College, Bengaluru (2023 – 2027)

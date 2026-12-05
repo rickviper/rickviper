@@ -25,26 +25,10 @@
 
 <h2>What teams can evaluate quickly</h2>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Full Stack Web Developer · PixelForge · Lasso · Cutout</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 2 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>116 contributions · 18 active days</p></td>
-</tr>
-</table>
 
 <p><sub>Computer Science Engineering student in the 7th semester with hands-on experience building full-stack web applications, backend services, database-driven applications, and AI-powered interfaces. Proficient in Python, JavaScript, HTML, CSS, FastAPI, SQL, Streamlit, and cloud platforms including AWS, Oracle Cloud Infrastructure, and Google Cloud Platform. Built and deployed practical projects independently and as part of hackathon teams; secured 2nd Rank at the DigitISE-2K25 Hackathon.</sub></p>
 
 <h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>116</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>7</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
 
 <p align="center">
 <picture>
@@ -98,15 +82,6 @@
 </picture>
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>39% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>23% of public code</sub></td>
-<td width="20%" align="center"><strong>Kotlin</strong><br /><sub>17% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>4% of public code</sub></td>
-</tr>
-</table>
 
 ## 🛠️ Languages & Tools
 

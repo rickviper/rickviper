@@ -22,12 +22,6 @@
 </table>
 </div>
 
-
-<h2>What teams can evaluate quickly</h2>
-
-
-<p><sub>Computer Science Engineering student in the 7th semester with hands-on experience building full-stack web applications, backend services, database-driven applications, and AI-powered interfaces. Proficient in Python, JavaScript, HTML, CSS, FastAPI, SQL, Streamlit, and cloud platforms including AWS, Oracle Cloud Infrastructure, and Google Cloud Platform. Built and deployed practical projects independently and as part of hackathon teams; secured 2nd Rank at the DigitISE-2K25 Hackathon.</sub></p>
-
 <h2>Proof at a glance</h2>
 
 <p align="center">

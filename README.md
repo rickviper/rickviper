@@ -169,4 +169,4 @@
 
 <b>Education</b>
 
-- Bachelor of Engineering (B.E.) – Computer Science &amp; Engineering — AMC Engineering College, Bengaluru (2023 – 2027)
+- Bachelor of Engineering (B.E.) – Computer Science &amp; Engineering: AMC Engineering College, Bengaluru (2023 – 2027)
